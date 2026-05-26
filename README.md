@@ -104,7 +104,6 @@ The objective was to identify whether a small set of interpretable rules could e
 Evaluation metrics included:
 
 - Accuracy
-- Precision
 - Recall
 
 ---
@@ -198,8 +197,9 @@ aid-to-nicaraguan-contras = yes
 → export-administration-act-south-africa = yes
 ```
 
-Confidence = 0.99
-Lift = 1.15
+- Confidence = 0.99
+- Lift = 1.15
+  
 This rule highlights ideological coherence across foreign policy votes.
 
 #### Example 2
