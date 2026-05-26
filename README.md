@@ -193,8 +193,10 @@ Some strong co-occurrence rules were identified.
 
 #### Example 1
 
+```text
 aid-to-nicaraguan-contras = yes
 → export-administration-act-south-africa = yes
+```
 
 Confidence = 0.99
 Lift = 1.15
