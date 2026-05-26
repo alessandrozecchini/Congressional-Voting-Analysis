@@ -32,8 +32,9 @@ Missing values replaced with the most frequent value (mode) computed over the da
 This choice was motivated by the intention to use the same dataset across all techniques (in fact different techniques treat missing values in different ways).
 
 ### FEATURE SELECTION
-2 attributes removed (immigration and water -project-cost-sharing) due to their information gain close to 0.
+2 attributes removed (*immigration* and *water-project-cost-sharing*) due to their information gain close to 0.
 The aim of this choice was to reduce the noise and focusing on the most informative attributes.
+![Attributes removed](images/InfGain.png)
 
 ## MODELING
 ### DECISION TREE
@@ -66,7 +67,7 @@ Use of purity as an external measures for clustering validation.
 
 ## RESULTS
 ### DECISION TREE
-/inserire immagine/
+![Decision Tree](images/DecisionTree.png)
 5 internal decision nodes and 6 leaves nodes.
 physician-fee-freeze as root (strong polarization on this topic, representatives who voted “no” are almost exclusively
 classified as Democrats).
@@ -77,7 +78,7 @@ For Republicans, precision and recall are slightly lower but still very high, bo
 
 ### RULE-BASED CLASSIFIER
 The resulting model consists of only two rules:
-If physician-fee-freeze = yes, then Class = Republican. Otherwise, Class = Democrat.
+If *physician-fee-freeze* = yes, then Class = Republican. Otherwise, Class = Democrat.
 Strong ideological polarization associated with this specific vote.
 Accuracy of 95.63% (416 instances out of 435 correctly classified).
 For Democrats recall is 0.959 (nearly all Democratic representatives are correctly identified).
@@ -85,12 +86,12 @@ For Republicans recall is 0.952
 
 ### ASSOCIATION RULES
 Some strong rules revealing co-occurence have been identified:
-aid-to-nicaraguan-contras = yes 257 -> export-administration-act-south-africa= yes 254     conf (0.99) lift:(1.15)
+*aid-to-nicaraguan-contras* = yes 257 -> *export-administration-act-south-africa* = yes 254     conf (0.99) lift:(1.15)
 This rule highlights a ideological coherence between votes and don’t explicitly involve party affiliation.
 Representatives supporting one foreign policy measure are extremely likely to support others as well.
-physician-fee-freeze = no 258 -> Class = democrat 253     conf (0.98) lift:(1.6)
+*physician-fee-freeze* = no 258 -> Class = democrat 253     conf (0.98) lift:(1.6)
 This rule instead highlights a link between vote and party affiliation.
-In 98% of the cases who vote no to physician-fee-freeze are Democrats.
+In 98% of the cases who vote no to *physician-fee-freeze* are Democrats.
 
 ### CLUSTERING
 Two clusters produced containing 53% and 47% of the instances, respectively (with training set).
