@@ -77,7 +77,7 @@ Two attributes (`immigration` and `water-project-cost-sharing`) were removed due
 
 The objective was to reduce noise and focus only on the most informative attributes.
 
-![Low Information Gain Attributes](images/InfGain.png)
+![Low Information Gain Attributes](images/AttributesRemoved.png)
 
 ---
 
