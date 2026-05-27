@@ -77,8 +77,6 @@ Two attributes (`immigration` and `water-project-cost-sharing`) were removed due
 
 The objective was to reduce noise and focus only on the most informative attributes.
 
-![Low Information Gain Attributes](images/AttributesRemoved.png)
-
 ---
 
 ## Modeling
@@ -217,6 +215,8 @@ In 98% of the cases, representatives voting `no` on `physician-fee-freeze` were 
 ---
 
 ### Clustering
+
+![Clustering](images/Clustering.png)
 
 K-Means produced two clusters containing:
 
