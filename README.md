@@ -22,7 +22,7 @@ The project was developed using the **Weka** software environment.
 ## Table of Contents
 
 - [Introduction](#Introduction)
-- [Related Work](#Methodology)
+- [Methodology](#Methodology)
 - [Data Understanding](#Data-Understanding)
 - [Data Preparation](#Data-Preparation)
 - [Modeling](#Modeling)
