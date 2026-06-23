@@ -19,6 +19,18 @@ The project was developed using the **Weka** software environment.
 
 ---
 
+## Table of Contents
+
+- [Introduction](#Introduction)
+- [Related Work](#Methodology)
+- [Data Understanding](#Data-Understanding)
+- [Data Preparation](#Data-Preparation)
+- [Modeling](#Modeling)
+- [Results](#Results)
+- [Conclusions](#Conclusions)
+
+---
+
 ## Introduction
 
 The Congressional Voting Records dataset contains voting information for members of the U.S. House of Representatives on a set of key legislative issues.
